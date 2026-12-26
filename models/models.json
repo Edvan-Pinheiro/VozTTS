@@ -1,0 +1,16 @@
+{
+  "faber-medium": {
+    "name": "Faber",
+    "gender": "Masculino",
+    "quality": "medium",
+    "description": "Voz masculina clara e articulada",
+    "model_file": "pt_BR-faber-medium.onnx"
+  },
+  "cadu-medium": {
+    "name": "Cadu",
+    "gender": "Masculino",
+    "quality": "medium",
+    "description": "Voz masculina natural e fluida",
+    "model_file": "pt_BR-cadu-medium.onnx"
+  }
+}
