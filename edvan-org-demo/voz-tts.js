@@ -15,7 +15,7 @@ const FALLBACK_SAMPLES = [
   },
   {
     id: 'voz-tts-2',
-    label: 'Estudo & Vídeo',
+    label: 'Estudo e Video',
     text: 'Ideal para aulas, tutoriais em vídeo e leitura rápida de documentos.',
     ogg: '/assets/media/audio/apps/voz-tts-2.ogg',
     mp3: '/assets/media/audio/apps/voz-tts-2.mp3',
